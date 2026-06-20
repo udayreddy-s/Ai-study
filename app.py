@@ -77,7 +77,7 @@ if uploaded_file is not None:
         st.success("Notes loaded successfully! Choose a tab below to study.")
         
         # --- TABS ---
-        tab1, tab2, tab3, tab4 = st.tabs([" Summary", "❓ Quiz & Questions", " Flashcards", "💬 Ask Tutor"])
+        tab1, tab2, tab3, tab4 = st.tabs([" Summary", " ❓Quiz & Questions", " Flashcards", "💬 Ask Tutor"])
         
         # ================= TAB 1: SUMMARY =================
         with tab1:
